@@ -41,14 +41,25 @@ async function generateM3U() {
         }
 
         const eventsData = await eventsRes.json();
-        const streamsData = await streamsRes.json();
+        const streamsPayload = await streamsRes.json();
+        const streamsData =
+            streamsPayload === null ? {} : streamsPayload;
 
         if (!Array.isArray(eventsData)) {
             throw new Error("Events API did not return an array.");
         }
 
-        if (!streamsData || typeof streamsData !== "object") {
+        if (
+            typeof streamsData !== "object" ||
+            Array.isArray(streamsData)
+        ) {
             throw new Error("Streams API returned invalid data.");
+        }
+
+        if (streamsPayload === null) {
+            console.warn(
+                "Streams API returned null; treating it as an empty stream collection."
+            );
         }
 
         console.log(`Events API returned ${eventsData.length} items.`);
