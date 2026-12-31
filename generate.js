@@ -49,10 +49,7 @@ async function generateM3U() {
             throw new Error("Events API did not return an array.");
         }
 
-        if (
-            typeof streamsData !== "object" ||
-            Array.isArray(streamsData)
-        ) {
+        if (typeof streamsData !== "object") {
             throw new Error("Streams API returned invalid data.");
         }
 
