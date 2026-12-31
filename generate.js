@@ -12,7 +12,7 @@ const firebaseApiKey =
     "AIzaSyBIfjXqlm2QLLctnTUQUNK9j9Kf2ybS7yw";
 
 const fallbackApiUrl =
-    "https://sueugeuisjetegejeid.shop/";
+    "https://sohaidoegeve2.shop/";
 
 const livxowCrypto = {
     key: "M8mkKlNL75K4nl15",
@@ -295,7 +295,25 @@ function escapeM3U(value) {
 }
 
 function getStreamUrl(stream) {
-    return stream.url || stream.stream_url || stream.link || "";
+    const value = String(
+        stream.url || stream.stream_url || stream.link || ""
+    ).trim();
+    if (!/^https?:\/\//i.test(value)) {
+        return "";
+    }
+    return value;
+}
+
+function getEventDisplayName(event) {
+    const teamA = String(event.teamAName || "").trim();
+    const teamB = String(event.teamBName || "").trim();
+    const name = String(event.eventName || "").trim();
+
+    if (teamA && teamB && teamA.toLowerCase() !== teamB.toLowerCase()) {
+        return name ? `${name} (${teamA} vs ${teamB})` : `${teamA} vs ${teamB}`;
+    }
+
+    return name || teamA || teamB || "Unknown Event";
 }
 
 function normalizeHeaderName(name) {
@@ -342,35 +360,70 @@ function formatStreamHeaders(stream, streamUrl) {
     };
 }
 
+async function fetchEventsFromBaseUrl(baseUrl) {
+    const response = await fetch(new URL("events.txt", baseUrl), {
+        headers: fetchHeaders,
+        signal: AbortSignal.timeout(20000)
+    });
+
+    if (!response.ok) {
+        throw new Error(`LivXow events.txt returned HTTP ${response.status}.`);
+    }
+
+    const body = await response.text();
+    if (!body.trim()) {
+        throw new Error("LivXow events.txt was empty.");
+    }
+
+    const eventsData = JSON.parse(decryptLivXowResponse(body));
+    if (!Array.isArray(eventsData)) {
+        throw new Error("LivXow events.txt did not return an array.");
+    }
+
+    return eventsData;
+}
+
+async function fetchEvents(baseUrl) {
+    try {
+        const eventsData = await fetchEventsFromBaseUrl(baseUrl);
+        console.log(`LivXow events.txt returned ${eventsData.length} items.`);
+        return eventsData;
+    } catch (error) {
+        console.warn(`Could not read events from LivXow API host: ${error.message}`);
+    }
+
+    console.log(`Trying fallback events API: ${new URL(eventsUrl).host}`);
+    const eventsResponse = await fetch(eventsUrl, {
+        headers: fetchHeaders,
+        signal: AbortSignal.timeout(20000)
+    });
+
+    if (!eventsResponse.ok) {
+        throw new Error(
+            `Events API returned ${eventsResponse.status} ${eventsResponse.statusText}.`
+        );
+    }
+
+    const eventsData = await eventsResponse.json();
+    if (!Array.isArray(eventsData)) {
+        throw new Error("Events API did not return an array.");
+    }
+
+    console.log(`Events API returned ${eventsData.length} items.`);
+    return eventsData;
+}
+
 async function generateM3U() {
     try {
         console.log("================================");
         console.log("Starting M3U generation");
         console.log("================================");
         console.log("");
-        console.log("Fetching event data and resolving the LivXow API...");
+        console.log("Resolving the LivXow API and fetching event data...");
 
-        const [eventsResponse, apiBaseUrl] = await Promise.all([
-            fetch(eventsUrl, {
-                headers: fetchHeaders,
-                signal: AbortSignal.timeout(20000)
-            }),
-            resolveLivXowBaseUrl()
-        ]);
-
-        if (!eventsResponse.ok) {
-            throw new Error(
-                `Events API returned ${eventsResponse.status} ${eventsResponse.statusText}.`
-            );
-        }
-
-        const eventsData = await eventsResponse.json();
-        if (!Array.isArray(eventsData)) {
-            throw new Error("Events API did not return an array.");
-        }
-
-        console.log(`Events API returned ${eventsData.length} items.`);
+        const apiBaseUrl = await resolveLivXowBaseUrl();
         console.log(`LivXow API host: ${new URL(apiBaseUrl).host}`);
+        const eventsData = await fetchEvents(apiBaseUrl);
 
         const now = new Date();
         const upcomingLimit = new Date(now.getTime() + 24 * 60 * 60 * 1000);
@@ -407,10 +460,7 @@ async function generateM3U() {
             }
 
             counters.totalEvents++;
-            const eventName =
-                event.eventName ||
-                `${event.teamAName || ""} vs ${event.teamBName || ""}`.trim() ||
-                "Unknown Event";
+            const eventName = getEventDisplayName(event);
 
             if (event.visible === false) {
                 counters.hiddenEvents++;
@@ -473,15 +523,11 @@ async function generateM3U() {
         for (const { event, eventName, streams } of fetchedEvents) {
             const category = event.category || "Live Sports";
             const logo = event.eventLogo || "";
-            let matchTitle = eventName;
-            if (event.teamAName && event.teamBName) {
-                matchTitle += ` (${event.teamAName} vs ${event.teamBName})`;
-            }
-            const groupTitle = `${category}: ${matchTitle}`;
+            const groupTitle = `${category}: ${eventName}`;
 
             for (const stream of streams) {
                 const streamUrl = getStreamUrl(stream);
-                if (!streamUrl || streamUrl === "https://no.link") {
+                if (!streamUrl || /^https?:\/\/no\.link\/?$/i.test(streamUrl)) {
                     continue;
                 }
 
