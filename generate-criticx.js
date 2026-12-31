@@ -42,12 +42,18 @@ async function generateCriticx() {
 
     // M3U ফরম্যাটে কনভার্ট করা
     let m3uContent = '#EXTM3U\n';
+    let channelCount = 0;
     channels.forEach(ch => {
       if (ch.url) {
         m3uContent += `#EXTINF:-1 tvg-logo="${ch.logo}" group-title="${ch.category}",${ch.name}\n`;
         m3uContent += `${ch.url}\n`;
+        channelCount++;
       }
     });
+
+    if (channelCount === 0) {
+      throw new Error("No channels with stream URLs found; keeping the existing playlist unchanged.");
+    }
 
     // ফোল্ডার না থাকলে তৈরি করবে
     if (!fs.existsSync(folderPath)) {

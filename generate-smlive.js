@@ -30,6 +30,7 @@ async function generateSMLive() {
 
     const newM3uLines = ["#EXTM3U\n"];
     let currentBlock = [];
+    let entryCount = 0;
 
     for (let i = 0; i < lines.length; i++) {
       const line = lines[i].trim();
@@ -62,10 +63,12 @@ async function generateSMLive() {
             
             // ফাইনাল প্লেলিস্টে ব্লকটি যুক্ত করা
             newM3uLines.push(currentBlock.join("\n"));
+            entryCount++;
           }
         } else {
           // যদি #EXTINF না থাকে, তবুও লিংকটি রেখে দেবে
           newM3uLines.push(currentBlock.join("\n"));
+          entryCount++;
         }
 
         // পরবর্তী ব্লকের জন্য রিসেট করা
@@ -74,6 +77,10 @@ async function generateSMLive() {
         // লিংক না হলে (যেমন: #EXTINF, #EXTVLCOPT ইত্যাদি) ব্লকে জমা করতে থাকবে
         currentBlock.push(line);
       }
+    }
+
+    if (entryCount === 0) {
+      throw new Error("No streams found; keeping the existing playlist unchanged.");
     }
 
     if (!fs.existsSync(folderPath)) {

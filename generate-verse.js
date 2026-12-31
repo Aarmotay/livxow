@@ -20,9 +20,11 @@ async function generateVerse() {
 
     const data = await response.json();
     let m3u = "#EXTM3U\n";
+    let channelCount = 0;
 
     for (const key in data) {
       const channel = data[key];
+      if (!channel || typeof channel !== 'object') continue;
       const name = channel.name || 'Unknown Channel';
       const logo = channel.logoUrl || '';
       const group = channel.category || 'Uncategorized';
@@ -31,7 +33,12 @@ async function generateVerse() {
       if (streamUrl) {
         m3u += `#EXTINF:-1 tvg-logo="${logo}" group-title="${group}",${name}\n`;
         m3u += `${streamUrl}\n`;
+        channelCount++;
       }
+    }
+
+    if (channelCount === 0) {
+      throw new Error("No channels found; keeping the existing playlist unchanged.");
     }
 
     // ফোল্ডার না থাকলে তৈরি করবে

@@ -5,6 +5,10 @@ on:
       - cron: '*/30 * * * *' 
   workflow_dispatch: 
 
+concurrency:
+  group: update-m3u-playlists
+  cancel-in-progress: false
+
 jobs:
   build-and-push:
     runs-on: ubuntu-latest
@@ -21,18 +25,23 @@ jobs:
           node-version: '24'
 
       - name: Generate Main M3U
+        continue-on-error: true
         run: node generate.js
       
       - name: Generate Toffee M3U
+        continue-on-error: true
         run: node generate-toffee.js
 
       - name: Generate Verse M3U
+        continue-on-error: true
         run: node generate-verse.js
 
       - name: Generate Criticx M3U
+        continue-on-error: true
         run: node generate-criticx.js
 
       - name: Generate SM Live M3U
+        continue-on-error: true
         run: node generate-smlive.js
 
       - name: Commit and Push Changes
