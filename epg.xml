@@ -1,129 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="livxow">
-  <channel id="livxow-bc5cbe22780b">
-    <display-name lang="en">D3 T20 Trophy</display-name>
-    <icon src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&amp;s=10"/>
+  <channel id="livxow-478c3dcf8a65">
+    <display-name lang="en">NBA (Wizards vs Spurs)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark"/>
   </channel>
-  <channel id="livxow-b3e429c15d59">
-    <display-name lang="en">One Friday Fights</display-name>
-    <icon src="https://iili.io/FDjaT1R.md.png"/>
+  <channel id="livxow-e91dd822746c">
+    <display-name lang="en">NCAA Division FBS (Georgia Bulldogs vs BYU)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark"/>
   </channel>
-  <channel id="livxow-bf47b327cdd6">
-    <display-name lang="en">The Golazo Show</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-49b76340bd3e">
-    <display-name lang="en">Saudi Pro League (Neom vs Al-Ahli)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark"/>
-  </channel>
-  <channel id="livxow-e77012f28ea4">
-    <display-name lang="en">Championship (Middlesbrough vs Preston)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-756042f072d3">
-    <display-name lang="en">Championship (Wrexham vs Bolton)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-042e72b80bbd">
-    <display-name lang="en">Championship (Bristol City vs West Ham)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-1f1c4442898b">
-    <display-name lang="en">Championship (Norwich vs Lincoln)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-0bbdf4a171ec">
-    <display-name lang="en">Championship (West Brom vs Stoke)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-565385786a59">
-    <display-name lang="en">Championship (Derby vs Blackburn)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-619436c434d1">
-    <display-name lang="en">Championship (Birmingham vs Portsmouth)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-f479f8d4d61d">
-    <display-name lang="en">Championship (Watford vs QPR)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-9c9d1c3f5f17">
-    <display-name lang="en">Championship (Swansea vs Charlton)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <channel id="livxow-641961d2c750">
-    <display-name lang="en">Championship (Southampton vs Cardiff)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark"/>
-  </channel>
-  <programme start="20270101124500 +0000" stop="20270101171500 +0000" channel="livxow-bc5cbe22780b">
-    <title lang="en">D3 T20 Trophy</title>
-    <desc lang="en">Cricket live on LivXow. Streams: T SPORTS HD [HD], T SPORTS SD [SD].</desc>
-    <category lang="en">Cricket</category>
+  <programme start="20270101220000 +0000" stop="20270102010000 +0000" channel="livxow-478c3dcf8a65">
+    <title lang="en">NBA (Wizards vs Spurs)</title>
+    <desc lang="en">Basketball live on LivXow. Streams: NBA TV FHD [FHD], NBA FHD [FHD], NBA HD [HD], NBA FHD (2) [FHD], 5Sport FHD [FHD], SD SERVER [SD].</desc>
+    <category lang="en">Basketball</category>
   </programme>
-  <programme start="20270101120000 +0000" stop="20270101180000 +0000" channel="livxow-b3e429c15d59">
-    <title lang="en">One Friday Fights</title>
-    <desc lang="en">Boxing live on LivXow. Streams: One Fight FHD [FHD].</desc>
-    <category lang="en">Boxing</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-bf47b327cdd6">
-    <title lang="en">The Golazo Show</title>
-    <desc lang="en">Football live on LivXow. Streams: PARAMOUNT+ FHD [FHD], PARAMOUNT+ ALT [FHD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101140000 +0000" stop="20270101162000 +0000" channel="livxow-49b76340bd3e">
-    <title lang="en">Saudi Pro League (Neom vs Al-Ahli)</title>
-    <desc lang="en">Football live on LivXow. Streams: FOX SPORTS FHD [FHD], FOX DEPORTES FHD [FHD], SportDigital FussBall [FHD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-e77012f28ea4">
-    <title lang="en">Championship (Middlesbrough vs Preston)</title>
-    <desc lang="en">Football live on LivXow. Streams: PARAMOUNT+ FHD [FHD], HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-756042f072d3">
-    <title lang="en">Championship (Wrexham vs Bolton)</title>
-    <desc lang="en">Football live on LivXow. Streams: PARAMOUNT+ FHD [FHD], beIN ENGLISH FHD [FHD], HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-042e72b80bbd">
-    <title lang="en">Championship (Bristol City vs West Ham)</title>
-    <desc lang="en">Football live on LivXow. Streams: PARAMOUNT+ FHD [FHD], FAST SERVER [HD], HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-1f1c4442898b">
-    <title lang="en">Championship (Norwich vs Lincoln)</title>
-    <desc lang="en">Football live on LivXow. Streams: HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-0bbdf4a171ec">
-    <title lang="en">Championship (West Brom vs Stoke)</title>
-    <desc lang="en">Football live on LivXow. Streams: PARAMOUNT+ FHD [FHD], HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-565385786a59">
-    <title lang="en">Championship (Derby vs Blackburn)</title>
-    <desc lang="en">Football live on LivXow. Streams: HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-619436c434d1">
-    <title lang="en">Championship (Birmingham vs Portsmouth)</title>
-    <desc lang="en">Football live on LivXow. Streams: PARAMOUNT+ FHD [FHD], HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-f479f8d4d61d">
-    <title lang="en">Championship (Watford vs QPR)</title>
-    <desc lang="en">Football live on LivXow. Streams: HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-9c9d1c3f5f17">
-    <title lang="en">Championship (Swansea vs Charlton)</title>
-    <desc lang="en">Football live on LivXow. Streams: HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
-  </programme>
-  <programme start="20270101150000 +0000" stop="20270101172000 +0000" channel="livxow-641961d2c750">
-    <title lang="en">Championship (Southampton vs Cardiff)</title>
-    <desc lang="en">Football live on LivXow. Streams: HD SERVER [HD], SD SERVER [SD].</desc>
-    <category lang="en">Football</category>
+  <programme start="20270101210000 +0000" stop="20270102005000 +0000" channel="livxow-e91dd822746c">
+    <title lang="en">NCAA Division FBS (Georgia Bulldogs vs BYU)</title>
+    <desc lang="en">American football live on LivXow. Streams: TSN 1 FHD [FHD], TSN 3 FHD [FHD], CFB HD [HD], SD SERVER [SD].</desc>
+    <category lang="en">American football</category>
   </programme>
 </tv>
