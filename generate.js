@@ -316,6 +316,38 @@ function getEventDisplayName(event) {
     return name || teamA || teamB || "Unknown Event";
 }
 
+function formatXmltvTime(date) {
+    const pad = value => String(value).padStart(2, "0");
+    return (
+        `${date.getUTCFullYear()}${pad(date.getUTCMonth() + 1)}` +
+        `${pad(date.getUTCDate())}${pad(date.getUTCHours())}` +
+        `${pad(date.getUTCMinutes())}${pad(date.getUTCSeconds())} +0000`
+    );
+}
+
+function escapeXml(value) {
+    return String(value || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&apos;");
+}
+
+function getChannelId(event, eventName) {
+    const key = [
+        eventName,
+        event.date,
+        event.time,
+        event.end_date,
+        event.end_time
+    ]
+        .map(value => String(value || ""))
+        .join("|");
+    const hash = crypto.createHash("sha1").update(key).digest("hex");
+    return `livxow-${hash.slice(0, 12)}`;
+}
+
 function normalizeHeaderName(name) {
     return String(name)
         .replace(/user-agent/gi, "User-Agent")
@@ -490,13 +522,13 @@ async function generateM3U() {
                 continue;
             }
 
-            eligibleEvents.push({ event, eventName });
+            eligibleEvents.push({ event, eventName, start, end });
         }
 
         const fetchedEvents = await mapWithConcurrency(
             eligibleEvents,
             6,
-            async ({ event, eventName }) => {
+            async ({ event, eventName, start, end }) => {
                 const result = await fetchEventStreams(apiBaseUrl, event);
                 if (result.requested) {
                     counters.streamFilesFetched++;
@@ -508,16 +540,20 @@ async function generateM3U() {
                     console.warn(`No stream records returned for ${eventName}.`);
                 }
                 counters.streamRecords += result.records.length;
-                return { event, eventName, streams: result.records };
+                return { event, eventName, start, end, streams: result.records };
             }
         );
 
         let m3u = `#EXTM3U\n\n`;
+        const epgChannels = [];
+        const epgProgrammes = [];
 
-        for (const { event, eventName, streams } of fetchedEvents) {
+        for (const { event, eventName, start, end, streams } of fetchedEvents) {
             const category = event.category || "Live Sports";
             const logo = event.eventLogo || "";
             const groupTitle = `${category}: ${eventName}`;
+            const channelId = getChannelId(event, eventName);
+            const streamNames = [];
 
             for (const stream of streams) {
                 const streamUrl = getStreamUrl(stream);
@@ -531,7 +567,8 @@ async function generateM3U() {
                 const drmKey = stream.api || stream.drm || "";
 
                 m3u +=
-                    `#EXTINF:-1 tvg-logo="${escapeM3U(logo)}" ` +
+                    `#EXTINF:-1 tvg-id="${escapeM3U(channelId)}" ` +
+                    `tvg-logo="${escapeM3U(logo)}" ` +
                     `group-title="${escapeM3U(groupTitle)}",` +
                     `${escapeM3U(streamName)}${escapeM3U(linkTag)}\n`;
 
@@ -548,6 +585,28 @@ async function generateM3U() {
 
                 m3u += `${formatted.url}\n\n`;
                 counters.generatedStreams++;
+                streamNames.push(`${streamName}${linkTag}`.trim());
+            }
+
+            if (streamNames.length) {
+                const xmlChannelId = escapeXml(channelId);
+                const xmlEventName = escapeXml(eventName);
+                const xmlCategory = escapeXml(category);
+
+                epgChannels.push(
+                    `  <channel id="${xmlChannelId}">\n` +
+                    `    <display-name lang="en">${xmlEventName}</display-name>\n` +
+                    (logo ? `    <icon src="${escapeXml(logo)}"/>\n` : "") +
+                    `  </channel>`
+                );
+
+                epgProgrammes.push(
+                    `  <programme start="${formatXmltvTime(start)}" stop="${formatXmltvTime(end)}" channel="${xmlChannelId}">\n` +
+                    `    <title lang="en">${xmlEventName}</title>\n` +
+                    `    <desc lang="en">${xmlCategory} live on LivXow. Streams: ${escapeXml(streamNames.join(", "))}.</desc>\n` +
+                    `    <category lang="en">${xmlCategory}</category>\n` +
+                    `  </programme>`
+                );
             }
         }
 
@@ -564,7 +623,15 @@ async function generateM3U() {
             );
         }
 
+        const epg =
+            `<?xml version="1.0" encoding="UTF-8"?>\n` +
+            `<tv generator-info-name="livxow">\n` +
+            epgChannels.join("\n") + (epgChannels.length ? "\n" : "") +
+            epgProgrammes.join("\n") + (epgProgrammes.length ? "\n" : "") +
+            `</tv>\n`;
+
         fs.writeFileSync("playlist.m3u", m3u, "utf8");
+        fs.writeFileSync("epg.xml", epg, "utf8");
 
         console.log("");
         console.log("================================");
@@ -579,7 +646,8 @@ async function generateM3U() {
         console.log(`Events missing stream paths: ${counters.missingLinks}`);
         console.log(`Streams generated: ${counters.generatedStreams}`);
         console.log(`Generated at: ${now.toISOString()}`);
-        console.log("Output: playlist.m3u");
+        console.log(`EPG channels: ${epgChannels.length}`);
+        console.log("Output: playlist.m3u, epg.xml");
         console.log("================================");
     } catch (error) {
         console.error("");

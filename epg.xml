@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="livxow">
+  <channel id="livxow-d126bfdeb2c7">
+    <display-name lang="en">NBA (Kings vs Nets)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark"/>
+  </channel>
+  <channel id="livxow-a6b6018df480">
+    <display-name lang="en">NCAA Division FBS (Ole Miss vs USC)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark"/>
+  </channel>
+  <programme start="20261231230000 +0000" stop="20270101020000 +0000" channel="livxow-d126bfdeb2c7">
+    <title lang="en">NBA (Kings vs Nets)</title>
+    <desc lang="en">Basketball live on LivXow. Streams: NBA FHD [FHD], NBA HD [HD], SD SERVER [SD].</desc>
+    <category lang="en">Basketball</category>
+  </programme>
+  <programme start="20261231204500 +0000" stop="20270101003500 +0000" channel="livxow-a6b6018df480">
+    <title lang="en">NCAA Division FBS (Ole Miss vs USC)</title>
+    <desc lang="en">American football live on LivXow. Streams: ESPN DEPORTES FHD [FHD].</desc>
+    <category lang="en">American football</category>
+  </programme>
+</tv>
