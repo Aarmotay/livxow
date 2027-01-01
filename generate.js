@@ -426,7 +426,6 @@ async function generateM3U() {
         const eventsData = await fetchEvents(apiBaseUrl);
 
         const now = new Date();
-        const upcomingLimit = new Date(now.getTime() + 24 * 60 * 60 * 1000);
         const counters = {
             totalEvents: 0,
             invalidItems: 0,
@@ -481,7 +480,7 @@ async function generateM3U() {
                 counters.expiredEvents++;
                 continue;
             }
-            if (start > upcomingLimit) {
+            if (start > now) {
                 counters.futureEvents++;
                 continue;
             }
@@ -513,12 +512,7 @@ async function generateM3U() {
             }
         );
 
-        let m3u =
-            `#EXTM3U\n\n` +
-            `#EXTINF:-1 tvg-logo="https://telegram.org/img/t_logo.png" group-title="📢 SOCIAL MEDIA", 🚀 JOIN TELEGRAM CHANNEL\n` +
-            `https://raw.githubusercontent.com/aiorbd-video/video/refs/heads/main/test1/output.m3u8\n\n` +
-            `#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b8/2021_Facebook_icon.svg" group-title="📢 SOCIAL MEDIA", 🌐 JOIN FACEBOOK GROUP\n` +
-            `https://raw.githubusercontent.com/aiorbd-video/video/refs/heads/main/Allinonesocialvid/output.m3u8\n\n`;
+        let m3u = `#EXTM3U\n\n`;
 
         for (const { event, eventName, streams } of fetchedEvents) {
             const category = event.category || "Live Sports";
@@ -565,8 +559,8 @@ async function generateM3U() {
         console.log(`Streams generated: ${counters.generatedStreams}`);
 
         if (counters.generatedStreams === 0) {
-            throw new Error(
-                "No stream URLs were generated; keeping the existing playlist unchanged."
+            console.warn(
+                "No live stream URLs were generated; writing an empty playlist."
             );
         }
 
@@ -581,7 +575,7 @@ async function generateM3U() {
         console.log(`Hidden events skipped: ${counters.hiddenEvents}`);
         console.log(`Invalid events skipped: ${counters.invalidEvents}`);
         console.log(`Expired events removed: ${counters.expiredEvents}`);
-        console.log(`Events >24h away skipped: ${counters.futureEvents}`);
+        console.log(`Upcoming events skipped: ${counters.futureEvents}`);
         console.log(`Events missing stream paths: ${counters.missingLinks}`);
         console.log(`Streams generated: ${counters.generatedStreams}`);
         console.log(`Generated at: ${now.toISOString()}`);
