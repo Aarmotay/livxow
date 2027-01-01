@@ -1,22 +1,44 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="livxow-d126bfdeb2c7" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Kings vs Nets)",NBA FHD[FHD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-https://live-ng.kinescopecdn.net/493808aa-4dab-4672-b9c0-47a85b2a5539/master.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",WILLOW FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-d126bfdeb2c7" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Kings vs Nets)",NBA HD[HD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63795/load-playlist.m3u8|Referer=https://gooz.aapmains.net
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",FOX CRICKET FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
+https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-d126bfdeb2c7" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Kings vs Nets)",SD SERVER[SD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
-http://193.47.62.41/hls/OPPP.m3u8|Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc&User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",FANCODE FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
 
-#EXTINF:-1 tvg-id="livxow-7a44d4a3d88e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Missouri vs Baylor)",CFB HD[HD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63802/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",WILLOW ALT[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-7a44d4a3d88e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Missouri vs Baylor)",SD SERVER[SD]
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",SKY CRICKET FHD[FHD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla
+https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|User-Agent=Mozilla
+
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",TEN SPORTS HD[HD]
+https://live.msnetworks.net/ten-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",TAPMAD FHD[FHD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tapmad.com/
+https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|Referer=https://tapmad.com/
+
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",PTV SPORTS HD[HD]
+https://live.msnetworks.net/ptv-sports/master.m3u8
+
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",EUROSPORT HD[HD]
+https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+
+#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",SD SERVER[SD]
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
-http://193.47.62.59/hls/J888.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
+http://193.47.62.50/hls/SSSSAA.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
 

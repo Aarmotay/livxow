@@ -1,21 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="livxow">
-  <channel id="livxow-d126bfdeb2c7">
-    <display-name lang="en">NBA (Kings vs Nets)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark"/>
+  <channel id="livxow-c395cfe19d40">
+    <display-name lang="en">Big Bash League (REN vs SIX)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark"/>
   </channel>
-  <channel id="livxow-7a44d4a3d88e">
-    <display-name lang="en">NCAA Division FBS (Missouri vs Baylor)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark"/>
-  </channel>
-  <programme start="20261231230000 +0000" stop="20270101020000 +0000" channel="livxow-d126bfdeb2c7">
-    <title lang="en">NBA (Kings vs Nets)</title>
-    <desc lang="en">Basketball live on LivXow. Streams: NBA FHD [FHD], NBA HD [HD], SD SERVER [SD].</desc>
-    <category lang="en">Basketball</category>
-  </programme>
-  <programme start="20270101003000 +0000" stop="20270101042000 +0000" channel="livxow-7a44d4a3d88e">
-    <title lang="en">NCAA Division FBS (Missouri vs Baylor)</title>
-    <desc lang="en">American football live on LivXow. Streams: CFB HD [HD], SD SERVER [SD].</desc>
-    <category lang="en">American football</category>
+  <programme start="20270101050000 +0000" stop="20270101093000 +0000" channel="livxow-c395cfe19d40">
+    <title lang="en">Big Bash League (REN vs SIX)</title>
+    <desc lang="en">Cricket live on LivXow. Streams: WILLOW FHD [FHD], FOX CRICKET FHD [FHD], FANCODE FHD [FHD], WILLOW ALT [FHD], SKY CRICKET FHD [FHD], TEN SPORTS HD [HD], TAPMAD FHD [FHD], PTV SPORTS HD [HD], EUROSPORT HD [HD], SD SERVER [SD].</desc>
+    <category lang="en">Cricket</category>
   </programme>
 </tv>
