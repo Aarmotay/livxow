@@ -1,44 +1,143 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",WILLOW FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-bc5cbe22780b" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10" group-title="Cricket: D3 T20 Trophy",T SPORTS HD[HD]
+http://103.209.196.22:84/feed1001/index.m3u8
+
+#EXTINF:-1 tvg-id="livxow-bc5cbe22780b" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4LljZOZPArPjZOpe8lfKRGR3UBOU9aYdJCIbPoM5q_w&s=10" group-title="Cricket: D3 T20 Trophy",T SPORTS SD[SD]
+http://80.97.161.64/r/d3/master.m3u8
+
+#EXTINF:-1 tvg-id="livxow-b3e429c15d59" tvg-logo="https://iili.io/FDjaT1R.md.png" group-title="Boxing: One Friday Fights",One Fight FHD[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=308006101c8fd0262c0f529319b9c127:37683aadc75b1450efa82d62c647984d
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",FOX CRICKET FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-bf47b327cdd6" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: The Golazo Show",PARAMOUNT+ FHD[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
-https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=d6994d3ea1c038e43574810f0edb7a7d:2df19163ca0835af668d141a4af0d6e6
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/byfrnkierd/out/v1/b19e1aebc92d42b0bc8091e77660a457/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",FANCODE FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-bf47b327cdd6" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: The Golazo Show",PARAMOUNT+ ALT[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
+#KODIPROP:inputstream.adaptive.license_key=d6994d3ea1c038e43574810f0edb7a7d:2df19163ca0835af668d141a4af0d6e6
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/byfrnkierd/out/v1/b19e1aebc92d42b0bc8091e77660a457/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",WILLOW ALT[FHD]
+#EXTINF:-1 tvg-id="livxow-49b76340bd3e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football: Saudi Pro League (Neom vs Al-Ahli)",FOX SPORTS FHD[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9eb0e46fb18a0c9ad5bdacfc07985698:eefba0941cceb8419e7eabf5ad3b6831
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ixkkslpgh6/out/v1/601bbd2d2deb408bbd841c5b662cf199/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=8836fb04d62dc64c9f8a39ef8640d5eb:d4f05ce56c5231b7cdf53455bea58621
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",SKY CRICKET FHD[FHD]
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|User-Agent=Mozilla
+#EXTINF:-1 tvg-id="livxow-49b76340bd3e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football: Saudi Pro League (Neom vs Al-Ahli)",FOX DEPORTES FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",TEN SPORTS HD[HD]
-https://live.msnetworks.net/ten-sports/master.m3u8
+#EXTINF:-1 tvg-id="livxow-49b76340bd3e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football: Saudi Pro League (Neom vs Al-Ahli)",SportDigital FussBall[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",TAPMAD FHD[FHD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|Referer=https://tapmad.com/
+#EXTINF:-1 tvg-id="livxow-e77012f28ea4" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Middlesbrough vs Preston)",PARAMOUNT+ FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=75de2efc8c3f2e602f734eedf81f1015:e95677e3e4aeaec6df331bbb1bb19a28
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mcmh2oeeyv/out/v1/1b042d80e5d94c4ab94c9786ee8f16d2/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",PTV SPORTS HD[HD]
-https://live.msnetworks.net/ptv-sports/master.m3u8
+#EXTINF:-1 tvg-id="livxow-e77012f28ea4" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Middlesbrough vs Preston)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563796_gqzm.m3u8?auth_key=1798818795-0-0-0dc2daf55421645e31a4e1a61be98010&token=53969f129a9c1626&device=4&platform=rrty
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",EUROSPORT HD[HD]
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
+#EXTINF:-1 tvg-id="livxow-e77012f28ea4" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Middlesbrough vs Preston)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/J888A.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
-#EXTINF:-1 tvg-id="livxow-c395cfe19d40" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (REN vs SIX)",SD SERVER[SD]
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
-http://193.47.62.50/hls/SSSSAA.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-id="livxow-756042f072d3" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Wrexham vs Bolton)",PARAMOUNT+ FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=fd2e91bc92b95e8711b9ffa2b88c5138:7d9579f83dc2d1b69baf9222e82ed6f0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qrjbgp6nte/out/v1/1cad81791664437e915f50abf901d8eb/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-756042f072d3" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Wrexham vs Bolton)",beIN ENGLISH FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="livxow-756042f072d3" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Wrexham vs Bolton)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563803_gqzm.m3u8?auth_key=1798818671-0-0-faea9592e9637898cb3402f6dfdccc65&token=95b48a7a82da1741&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-756042f072d3" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Wrexham vs Bolton)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/J888AAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-042e72b80bbd" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Bristol City vs West Ham)",PARAMOUNT+ FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=39ef005742c0fcc14694012c8919b0bd:26ec532728fa32f8f9c4be5db7ac9af3
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gmrsjgavc0/out/v1/0e188d8f888e451f965853629f2894df/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-042e72b80bbd" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Bristol City vs West Ham)",FAST SERVER[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63821/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-042e72b80bbd" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Bristol City vs West Ham)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563793_gqzm.m3u8?auth_key=1798818919-0-0-8d8f6befe97284c542a48a67f844f09e&token=216f2e470f8c8c53&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-042e72b80bbd" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Bristol City vs West Ham)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.59/hls/LVVV.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-1f1c4442898b" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Norwich vs Lincoln)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563798_gqzm.m3u8?auth_key=1798818795-0-0-1461a5bf10a846d1e7c2f629659d035a&token=7a832884974d413a&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-1f1c4442898b" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Norwich vs Lincoln)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.59/hls/LVVVA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-0bbdf4a171ec" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (West Brom vs Stoke)",PARAMOUNT+ FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=97091001785e75a4ce2ad891e19060bf:704cadddcf981e8df3c4191957928da0
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/egupqp9jy1/out/v1/56ea4b98c95a4ca2be4c5653171e57f0/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-0bbdf4a171ec" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (West Brom vs Stoke)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563800_gqzm.m3u8?auth_key=1798818796-0-0-1a5b5585ce436866438055ccc0b6f87c&token=3890d16fdc9a6099&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-0bbdf4a171ec" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (West Brom vs Stoke)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.50/hls/IBBBAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-565385786a59" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Derby vs Blackburn)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563795_gqzm.m3u8?auth_key=1798818795-0-0-8ee482a3afed90ad9ba9223d258689b8&token=f9d55730c918705b&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-565385786a59" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Derby vs Blackburn)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.50/hls/IBBB.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-619436c434d1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Birmingham vs Portsmouth)",PARAMOUNT+ FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d52895f390d9f127d6db635d66eb2f44:d4e197b09733dba2531f2046dfb0e701
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b8ro7gmaxl/out/v1/ab5dcb327b404af287f1576e7f31cfde/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-619436c434d1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Birmingham vs Portsmouth)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563792_gqzm.m3u8?auth_key=1798818919-0-0-84dbfe53314b1497e0dbf4bf644072fe&token=0452345ebadbfeab&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-619436c434d1" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Birmingham vs Portsmouth)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/J888.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-f479f8d4d61d" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Watford vs QPR)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563799_gqzm.m3u8?auth_key=1798818795-0-0-f8b257f998789a7ed66f899b03ec8ec7&token=7a311e12d53a4e20&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-f479f8d4d61d" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Watford vs QPR)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.59/hls/LVVVAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-9c9d1c3f5f17" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Swansea vs Charlton)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563802_gqzm.m3u8?auth_key=1798818795-0-0-f5b66cfa9e904b60dc0d94c928eee6bd&token=09cbd3c85fcbf0ae&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-9c9d1c3f5f17" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Swansea vs Charlton)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/J888AA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-641961d2c750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Southampton vs Cardiff)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/sd-1-4563801_gqzm.m3u8?auth_key=1798818796-0-0-3afbc6be2f622977d66fee4d3b8b8b24&token=14d0411150337729&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-641961d2c750" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/18/image/dark" group-title="Football: Championship (Southampton vs Cardiff)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.50/hls/IBBBA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
 
