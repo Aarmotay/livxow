@@ -4,8 +4,8 @@
     <display-name lang="en">NBA (Kings vs Nets)</display-name>
     <icon src="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark"/>
   </channel>
-  <channel id="livxow-a6b6018df480">
-    <display-name lang="en">NCAA Division FBS (Ole Miss vs USC)</display-name>
+  <channel id="livxow-7a44d4a3d88e">
+    <display-name lang="en">NCAA Division FBS (Missouri vs Baylor)</display-name>
     <icon src="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark"/>
   </channel>
   <programme start="20261231230000 +0000" stop="20270101020000 +0000" channel="livxow-d126bfdeb2c7">
@@ -13,9 +13,9 @@
     <desc lang="en">Basketball live on LivXow. Streams: NBA FHD [FHD], NBA HD [HD], SD SERVER [SD].</desc>
     <category lang="en">Basketball</category>
   </programme>
-  <programme start="20261231204500 +0000" stop="20270101003500 +0000" channel="livxow-a6b6018df480">
-    <title lang="en">NCAA Division FBS (Ole Miss vs USC)</title>
-    <desc lang="en">American football live on LivXow. Streams: ESPN DEPORTES FHD [FHD].</desc>
+  <programme start="20270101003000 +0000" stop="20270101042000 +0000" channel="livxow-7a44d4a3d88e">
+    <title lang="en">NCAA Division FBS (Missouri vs Baylor)</title>
+    <desc lang="en">American football live on LivXow. Streams: CFB HD [HD], SD SERVER [SD].</desc>
     <category lang="en">American football</category>
   </programme>
 </tv>
