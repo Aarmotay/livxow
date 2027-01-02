@@ -1,48 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="livxow">
-  <channel id="livxow-12ebb56967c3">
-    <display-name lang="en">Friday Night SmackDown</display-name>
-    <icon src="https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png"/>
+  <channel id="livxow-7f5e61685187">
+    <display-name lang="en">Big Bash League (THU vs SCO)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark"/>
   </channel>
-  <channel id="livxow-985b52eb871a">
-    <display-name lang="en">NBA (Rockets vs Mavericks)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark"/>
+  <channel id="livxow-983fbac32f0b">
+    <display-name lang="en">A-League Men (Sydney FC vs Brisbane Roar)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark"/>
   </channel>
-  <channel id="livxow-b67a7422e440">
-    <display-name lang="en">NBA (Raptors vs Clippers)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark"/>
-  </channel>
-  <channel id="livxow-89fa5c85b188">
-    <display-name lang="en">NBA (Pistons vs Magic)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark"/>
-  </channel>
-  <channel id="livxow-26b227760ec9">
-    <display-name lang="en">NCAA Division FBS (Wake Forest vs Texas)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark"/>
-  </channel>
-  <programme start="20270102010000 +0000" stop="20270102040000 +0000" channel="livxow-12ebb56967c3">
-    <title lang="en">Friday Night SmackDown</title>
-    <desc lang="en">Boxing live on LivXow. Streams: USA TV FHD [FHD], SMACK HD [HD], SD SERVER [SD].</desc>
-    <category lang="en">Boxing</category>
+  <programme start="20270102081500 +0000" stop="20270102125000 +0000" channel="livxow-7f5e61685187">
+    <title lang="en">Big Bash League (THU vs SCO)</title>
+    <desc lang="en">Cricket live on LivXow. Streams: WILLOW FHD [FHD], FOX CRICKET FHD [FHD], FANCODE FHD [FHD], WILLOW ALT [FHD], SKY CRICKET FHD [FHD], TEN SPORTS HD [HD], TAPMAD FHD [FHD], PTV SPORTS HD [HD], EUROSPORT HD [HD], SD SERVER [SD].</desc>
+    <category lang="en">Cricket</category>
   </programme>
-  <programme start="20270102013000 +0000" stop="20270102043000 +0000" channel="livxow-985b52eb871a">
-    <title lang="en">NBA (Rockets vs Mavericks)</title>
-    <desc lang="en">Basketball live on LivXow. Streams: NBA TV FHD [FHD], NBA FHD (2) [FHD], 5Sport FHD [FHD].</desc>
-    <category lang="en">Basketball</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102033000 +0000" channel="livxow-b67a7422e440">
-    <title lang="en">NBA (Raptors vs Clippers)</title>
-    <desc lang="en">Basketball live on LivXow. Streams: TSN 4 FHD [FHD], TSN 5 FHD [FHD].</desc>
-    <category lang="en">Basketball</category>
-  </programme>
-  <programme start="20270102003000 +0000" stop="20270102033000 +0000" channel="livxow-89fa5c85b188">
-    <title lang="en">NBA (Pistons vs Magic)</title>
-    <desc lang="en">Basketball live on LivXow. Streams: NBA TV FHD [FHD], NBA FHD (2) [FHD], 5Sport STARS [FHD].</desc>
-    <category lang="en">Basketball</category>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102045000 +0000" channel="livxow-26b227760ec9">
-    <title lang="en">NCAA Division FBS (Wake Forest vs Texas)</title>
-    <desc lang="en">American football live on LivXow. Streams: TSN 1 FHD [FHD], TSN 3 FHD [FHD], ESPN DEPORTES FHD [FHD].</desc>
-    <category lang="en">American football</category>
+  <programme start="20270102084000 +0000" stop="20270102110000 +0000" channel="livxow-983fbac32f0b">
+    <title lang="en">A-League Men (Sydney FC vs Brisbane Roar)</title>
+    <desc lang="en">Football live on LivXow. Streams: TNT SPORTS FHD [FHD], SportDigital FussBall [FHD].</desc>
+    <category lang="en">Football</category>
   </programme>
 </tv>
