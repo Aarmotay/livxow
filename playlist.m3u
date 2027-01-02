@@ -1,55 +1,187 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",WILLOW FHD[FHD]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",FOX CRICKET FHD[FHD]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3fde22d2acee6652aa6db76827cb9754:820fe0ab0e825c9478fc783caee46f3e
-https://otte.cache.aiv-cdn.net/iad-nitro/playback/m/cvvfy4sle2/cvvfy4sle2/cenc.mpd
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",FANCODE FHD[FHD]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",WILLOW ALT[FHD]
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",SKY CRICKET FHD[FHD]
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla
-https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https|User-Agent=Mozilla
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",TEN SPORTS HD[HD]
-https://live.msnetworks.net/ten-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",TAPMAD FHD[FHD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://tapmad.com/
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8|Referer=https://tapmad.com/
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",PTV SPORTS HD[HD]
-https://live.msnetworks.net/ptv-sports/master.m3u8
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",EUROSPORT HD[HD]
-https://drk6xq0vhn.gpcdn.net/hls/euro_sports_hd.m3u8
-
-#EXTINF:-1 tvg-id="livxow-7f5e61685187" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark" group-title="Cricket: Big Bash League (THU vs SCO)",SD SERVER[SD]
+#EXTINF:-1 tvg-id="livxow-bcf654b0f205" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football: Saudi Pro League (Diriyah vs Al-Shabab)",SD SERVER[SD]
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
-http://193.47.62.55/hls/bbbbAAAA.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
+http://193.47.62.55/hls/U666AAA.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
 
-#EXTINF:-1 tvg-id="livxow-983fbac32f0b" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Football: A-League Men (Sydney FC vs Brisbane Roar)",TNT SPORTS FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-8cd74e5ac50c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Arsenal vs Ipswich)",PEACOCK FHD[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd|User-Agent=Mozilla/5.0
+#KODIPROP:inputstream.adaptive.license_key=f2a3d3c4790ddee71d28ac6e87c40d02:9fe8ba6434ed9fe0f9934f119f5b1379
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/xqziwhewkt/out/v1/eac4e8d887314281ba148d8bf639177e/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="livxow-983fbac32f0b" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark" group-title="Football: A-League Men (Sydney FC vs Brisbane Roar)",SportDigital FussBall[FHD]
+#EXTINF:-1 tvg-id="livxow-8cd74e5ac50c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Arsenal vs Ipswich)",FUBO SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=91565164d4913d938841e7f93904c3f3:d236a927234545cdac6e916658366aad
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/dub-nitro/live/clients/dash/enc/8yj32icorp/out/v1/3320b7dfb14e497084c2cc300cda1aa5/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="livxow-8cd74e5ac50c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Arsenal vs Ipswich)",FUBO SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d54be49ae8088afee19683b987733854:c36e7d08e1021e89ecd127a6a934842e
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5jptcn5kd7/out/v1/734e2579f6ef499a9d667b8911659679/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-8cd74e5ac50c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Arsenal vs Ipswich)",PEACOCK HD[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63875/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-8cd74e5ac50c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Arsenal vs Ipswich)",CAZE TV FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=34475edab991ad5e92548aebd710410a:501b209cccd323ac00bf5ac15b406cb4
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="livxow-8cd74e5ac50c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Arsenal vs Ipswich)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558755_gqzm.m3u8?auth_key=1798903458-0-0-ad03bd23f8ad2d1a986255180efc98cd&token=d234acf7b679e634&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-8cd74e5ac50c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Arsenal vs Ipswich)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/GFFFA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-438b748934a9" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Liverpool vs Coventry)",FUBO SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=aa4648fb62b4d003a02ac652adc15c22:9a1d693ff6f5713ba6b53e6099f81490
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/h9ibjyauj4/out/v1/42dd830cfc8140aea984c2c01166fd1c/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-438b748934a9" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Liverpool vs Coventry)",USA NETWORK HD[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63873/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-438b748934a9" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Liverpool vs Coventry)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558765_gqzm.m3u8?auth_key=1798903460-0-0-1e6a8262a5e2d4e25fda44946fe866aa&token=90236f1d28f789b3&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-438b748934a9" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Liverpool vs Coventry)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/GFFFAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-763d51462d2e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Brentford vs Crystal Palace)",FUBO SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ee6419067d33608c79f3d907ca9634c:4715285955a8cf4d06ae962d7dd241c1
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f7bbuvzdid/out/v1/d7f4f63d6d22400abc3e83956523a283/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-763d51462d2e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Brentford vs Crystal Palace)",PEACOCK HD[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63876/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-763d51462d2e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Brentford vs Crystal Palace)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558757_gqzm.m3u8?auth_key=1798903460-0-0-ea73d7626dcd17be8ce4dc474f8660f4&token=2936de920601ed38&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-763d51462d2e" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Brentford vs Crystal Palace)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.41/hls/GFFFAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-30ca846c32de" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Forest vs Fulham)",FUBO SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=30309be0d9215f683b2d9948fba8d599:acc2c0f9c6f054f8461c84558d40d42c
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wttq5axllg/out/v1/9a01afb3983444c9b0ebd5d4df2e47e2/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-30ca846c32de" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Forest vs Fulham)",PEACOCK HD[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63874/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-30ca846c32de" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Forest vs Fulham)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558770_gqzm.m3u8?auth_key=1798903462-0-0-3c93c3185e3b8fb58ae35a46d1798e1c&token=8c1c3ae94fa20cca&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-30ca846c32de" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Forest vs Fulham)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.50/hls/GFFFAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-975de21e5842" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Sunderland vs Hull)",FUBO SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7cee39a6ca714e07a07c259880573937:0ebc9f26f0de9cd50b93c9d0db639877
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/7pwvzhtksl/out/v1/de058960bb97403fa0291d38b662be1f/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-975de21e5842" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Sunderland vs Hull)",PEACOCK HD[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63872/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-975de21e5842" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Sunderland vs Hull)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558772_gqzm.m3u8?auth_key=1798903457-0-0-7922527e099f40e1f910ec49f7c01d42&token=2ca5ed3a82c98177&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-975de21e5842" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark" group-title="Football: Premier League (Sunderland vs Hull)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/GFFFAAAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-aaa2710bb681" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football: LaLiga (Levante vs Valencia)",DAZN SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1b2a6db6c621a9bda4ab61788085f0c9:08574671610c85f0effd482e09041c4b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bnib04qkfn/out/v1/a57d42e67ddc4cd8a11d19dd481d50ea/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-aaa2710bb681" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football: LaLiga (Levante vs Valencia)",beIN ENGLISH FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd?|User-Agent=Mozilla/5.0
+
+#EXTINF:-1 tvg-id="livxow-aaa2710bb681" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football: LaLiga (Levante vs Valencia)",D SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="livxow-aaa2710bb681" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football: LaLiga (Levante vs Valencia)",beIN LaLiga FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=14c480a4e02b511c2686238e497770a1:3a48af6173a9a12fcd56e5a0f82e1305
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5pcujat5qp/out/v1/9549c38c8ecb4920bb9a86274fb23c82/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-aaa2710bb681" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football: LaLiga (Levante vs Valencia)",ESPN DEPORTES FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
+
+#EXTINF:-1 tvg-id="livxow-aaa2710bb681" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football: LaLiga (Levante vs Valencia)",ESPN DEPORTES HD[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/63877/load-playlist-multi?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-aaa2710bb681" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark" group-title="Football: LaLiga (Levante vs Valencia)",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.55/hls/QLLLAAA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-1d7ca1bda3b3" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark" group-title="Football: LaLiga 2 (Girona vs Sabadell)",LALIGA HYPERMOTION ES[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a88617e904504ee291f49f0e60a51d49:17f92d59fde3b6d2bf4ffb48e8ca720a
+https://cache07.zapitv.com/live/eds_c2/HYPERMOTION1/dash_live_ez/HYPERMOTION1.mpd
+
+#EXTINF:-1 tvg-id="livxow-33cc77ebfcb8" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football: Ligue 1 (Brest vs Marseille)",beIN ENGLISH FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="livxow-33cc77ebfcb8" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football: Ligue 1 (Brest vs Marseille)",beIN SPORTS en Español[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="livxow-33cc77ebfcb8" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football: Ligue 1 (Brest vs Marseille)",NOVA SPORTS FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-33cc77ebfcb8" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football: Ligue 1 (Brest vs Marseille)",5Sport PLUS[FHD]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="livxow-33cc77ebfcb8" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football: Ligue 1 (Brest vs Marseille)",LIGUE1+ FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7dd0e534ce517ad281bfa15319c3a6ac:1506e8621c17bfec3948abd4272daec2
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/pzfm0szw3t/out/v1/f244ee39d25f4816bda1fdd18774befc/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-33cc77ebfcb8" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark" group-title="Football: Ligue 1 (Brest vs Marseille)",HD SERVER[HD]
+https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4550968_gqzm.m3u8?auth_key=1798907975-0-0-503b8dffd54e1d6ff3baf351417dd100&token=bb5420b86d71bbd0&device=4&platform=rrty
+
+#EXTINF:-1 tvg-id="livxow-c48f3deb2633" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football: Saudi Pro League (Al-Qadsiah vs Al-Khaleej)",SportDigital FussBall[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-c48f3deb2633" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football: Saudi Pro League (Al-Qadsiah vs Al-Khaleej)",FOX DEPORTES FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-c48f3deb2633" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark" group-title="Football: Saudi Pro League (Al-Qadsiah vs Al-Khaleej)",FOX SOCCER+[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=f8fdf8031d531408db74b2d53586a6c6:a096cfe8d70581cbd649a0fb9e5c6c9f
+https://vi-cache02.atnicdn.com/live/edsche/fox_soccer_plus_hd/dash/fox_soccer_plus_hd.mpd
 

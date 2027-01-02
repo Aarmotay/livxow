@@ -1,21 +1,93 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="livxow">
-  <channel id="livxow-7f5e61685187">
-    <display-name lang="en">Big Bash League (THU vs SCO)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/11162/image/dark"/>
+  <channel id="livxow-bcf654b0f205">
+    <display-name lang="en">Saudi Pro League (Diriyah vs Al-Shabab)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark"/>
   </channel>
-  <channel id="livxow-983fbac32f0b">
-    <display-name lang="en">A-League Men (Sydney FC vs Brisbane Roar)</display-name>
-    <icon src="https://img.sofascore.com/api/v1/unique-tournament/136/image/dark"/>
+  <channel id="livxow-8cd74e5ac50c">
+    <display-name lang="en">Premier League (Arsenal vs Ipswich)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"/>
   </channel>
-  <programme start="20270102081500 +0000" stop="20270102125000 +0000" channel="livxow-7f5e61685187">
-    <title lang="en">Big Bash League (THU vs SCO)</title>
-    <desc lang="en">Cricket live on LivXow. Streams: WILLOW FHD [FHD], FOX CRICKET FHD [FHD], FANCODE FHD [FHD], WILLOW ALT [FHD], SKY CRICKET FHD [FHD], TEN SPORTS HD [HD], TAPMAD FHD [FHD], PTV SPORTS HD [HD], EUROSPORT HD [HD], SD SERVER [SD].</desc>
-    <category lang="en">Cricket</category>
+  <channel id="livxow-438b748934a9">
+    <display-name lang="en">Premier League (Liverpool vs Coventry)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"/>
+  </channel>
+  <channel id="livxow-763d51462d2e">
+    <display-name lang="en">Premier League (Brentford vs Crystal Palace)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"/>
+  </channel>
+  <channel id="livxow-30ca846c32de">
+    <display-name lang="en">Premier League (Forest vs Fulham)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"/>
+  </channel>
+  <channel id="livxow-975de21e5842">
+    <display-name lang="en">Premier League (Sunderland vs Hull)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/17/image/dark"/>
+  </channel>
+  <channel id="livxow-aaa2710bb681">
+    <display-name lang="en">LaLiga (Levante vs Valencia)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/8/image/dark"/>
+  </channel>
+  <channel id="livxow-1d7ca1bda3b3">
+    <display-name lang="en">LaLiga 2 (Girona vs Sabadell)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/54/image/dark"/>
+  </channel>
+  <channel id="livxow-33cc77ebfcb8">
+    <display-name lang="en">Ligue 1 (Brest vs Marseille)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/34/image/dark"/>
+  </channel>
+  <channel id="livxow-c48f3deb2633">
+    <display-name lang="en">Saudi Pro League (Al-Qadsiah vs Al-Khaleej)</display-name>
+    <icon src="https://img.sofascore.com/api/v1/unique-tournament/955/image/dark"/>
+  </channel>
+  <programme start="20270102145500 +0000" stop="20270102171500 +0000" channel="livxow-bcf654b0f205">
+    <title lang="en">Saudi Pro League (Diriyah vs Al-Shabab)</title>
+    <desc lang="en">Football live on LivXow. Streams: SD SERVER [SD].</desc>
+    <category lang="en">Football</category>
   </programme>
-  <programme start="20270102084000 +0000" stop="20270102110000 +0000" channel="livxow-983fbac32f0b">
-    <title lang="en">A-League Men (Sydney FC vs Brisbane Roar)</title>
-    <desc lang="en">Football live on LivXow. Streams: TNT SPORTS FHD [FHD], SportDigital FussBall [FHD].</desc>
+  <programme start="20270102150000 +0000" stop="20270102172000 +0000" channel="livxow-8cd74e5ac50c">
+    <title lang="en">Premier League (Arsenal vs Ipswich)</title>
+    <desc lang="en">Football live on LivXow. Streams: PEACOCK FHD [FHD], FUBO SPORTS FHD [FHD], FUBO SPORTS FHD [FHD], PEACOCK HD [HD], CAZE TV FHD [FHD], HD SERVER [HD], SD SERVER [SD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102172000 +0000" channel="livxow-438b748934a9">
+    <title lang="en">Premier League (Liverpool vs Coventry)</title>
+    <desc lang="en">Football live on LivXow. Streams: FUBO SPORTS FHD [FHD], USA NETWORK HD [HD], HD SERVER [HD], SD SERVER [SD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102172000 +0000" channel="livxow-763d51462d2e">
+    <title lang="en">Premier League (Brentford vs Crystal Palace)</title>
+    <desc lang="en">Football live on LivXow. Streams: FUBO SPORTS FHD [FHD], PEACOCK HD [HD], HD SERVER [HD], SD SERVER [SD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102172000 +0000" channel="livxow-30ca846c32de">
+    <title lang="en">Premier League (Forest vs Fulham)</title>
+    <desc lang="en">Football live on LivXow. Streams: FUBO SPORTS FHD [FHD], PEACOCK HD [HD], HD SERVER [HD], SD SERVER [SD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102150000 +0000" stop="20270102172000 +0000" channel="livxow-975de21e5842">
+    <title lang="en">Premier League (Sunderland vs Hull)</title>
+    <desc lang="en">Football live on LivXow. Streams: FUBO SPORTS FHD [FHD], PEACOCK HD [HD], HD SERVER [HD], SD SERVER [SD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102151500 +0000" stop="20270102173500 +0000" channel="livxow-aaa2710bb681">
+    <title lang="en">LaLiga (Levante vs Valencia)</title>
+    <desc lang="en">Football live on LivXow. Streams: DAZN SPORTS FHD [FHD], beIN ENGLISH FHD [FHD], D SPORTS FHD [FHD], beIN LaLiga FHD [FHD], ESPN DEPORTES FHD [FHD], ESPN DEPORTES HD [HD], SD SERVER [SD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102151500 +0000" stop="20270102173500 +0000" channel="livxow-1d7ca1bda3b3">
+    <title lang="en">LaLiga 2 (Girona vs Sabadell)</title>
+    <desc lang="en">Football live on LivXow. Streams: LALIGA HYPERMOTION ES [FHD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102160000 +0000" stop="20270102182000 +0000" channel="livxow-33cc77ebfcb8">
+    <title lang="en">Ligue 1 (Brest vs Marseille)</title>
+    <desc lang="en">Football live on LivXow. Streams: beIN ENGLISH FHD [FHD], beIN SPORTS en Español [FHD], NOVA SPORTS FHD [FHD], 5Sport PLUS [FHD], LIGUE1+ FHD [FHD], HD SERVER [HD].</desc>
+    <category lang="en">Football</category>
+  </programme>
+  <programme start="20270102163000 +0000" stop="20270102185000 +0000" channel="livxow-c48f3deb2633">
+    <title lang="en">Saudi Pro League (Al-Qadsiah vs Al-Khaleej)</title>
+    <desc lang="en">Football live on LivXow. Streams: SportDigital FussBall [FHD], FOX DEPORTES FHD [FHD], FOX SOCCER+ [FHD].</desc>
     <category lang="en">Football</category>
   </programme>
 </tv>
