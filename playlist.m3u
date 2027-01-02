@@ -1,45 +1,66 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-id="livxow-478c3dcf8a65" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Wizards vs Spurs)",NBA TV FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-12ebb56967c3" tvg-logo="https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png" group-title="Boxing: Friday Night SmackDown",USA TV FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=66aa6165514229672eab79ab362334ef:7450daee7d7344e9fc7bcdb9b551298f
+https://vi-cache01.atnicdn.com/live/edsche/viya_usa_hd/dash/viya_usa_hd.mpd
+
+#EXTINF:-1 tvg-id="livxow-12ebb56967c3" tvg-logo="https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png" group-title="Boxing: Friday Night SmackDown",SMACK HD[HD]
+#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
+https://chatgpt.hereisman.net/playlist/61171/load-playlist?&.m3u8|Referer=https://gooz.aapmains.net
+
+#EXTINF:-1 tvg-id="livxow-12ebb56967c3" tvg-logo="https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png" group-title="Boxing: Friday Night SmackDown",SD SERVER[SD]
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+http://193.47.62.44/hls/kyyyA.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36&Referer=http://www.fawanews.sc/&Origin=http://www.fawanews.sc
+
+#EXTINF:-1 tvg-id="livxow-985b52eb871a" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Rockets vs Mavericks)",NBA TV FHD[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef
 https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd
 
-#EXTINF:-1 tvg-id="livxow-478c3dcf8a65" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Wizards vs Spurs)",NBA FHD[FHD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-https://live-ng.kinescopecdn.net/24e56fab-b65f-4712-9c10-9999560f99e7/master.m3u8|Referer=http://www.fawanews.sc/
-
-#EXTINF:-1 tvg-id="livxow-478c3dcf8a65" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Wizards vs Spurs)",NBA HD[HD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63845/load-playlist.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="livxow-478c3dcf8a65" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Wizards vs Spurs)",NBA FHD (2)[FHD]
+#EXTINF:-1 tvg-id="livxow-985b52eb871a" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Rockets vs Mavericks)",NBA FHD (2)[FHD]
 https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https
 
-#EXTINF:-1 tvg-id="livxow-478c3dcf8a65" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Wizards vs Spurs)",5Sport FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-985b52eb871a" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Rockets vs Mavericks)",5Sport FHD[FHD]
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="livxow-478c3dcf8a65" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Wizards vs Spurs)",SD SERVER[SD]
-#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
-http://193.47.62.41/hls/VIIIAA.m3u8|User-Agent=Mozilla/5.0 (Linux; Android 15; motorola edge 50 fusion Build/V2UUI35.39-21-7-5-1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.8037.101 Mobile Safari/537.36&Origin=http://www.fawanews.sc&Referer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-id="livxow-b67a7422e440" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Raptors vs Clippers)",TSN 4 FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="livxow-e91dd822746c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Georgia Bulldogs vs BYU)",TSN 1 FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-b67a7422e440" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Raptors vs Clippers)",TSN 5 FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-id="livxow-89fa5c85b188" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Pistons vs Magic)",NBA TV FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=84077d18bcf234a42de3745be106a87f:aee3069c062ec8ee6bfdd32985f287ef
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/2jbycgm3g3/out/v1/066dd9325648468c9ecdc8b272370931/cenc.mpd
+
+#EXTINF:-1 tvg-id="livxow-89fa5c85b188" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Pistons vs Magic)",NBA FHD (2)[FHD]
+https://bl.rutube.ru/livestream/d01241e9fd2bc2d65dbf6d74cca02f89/index.m3u8?s=Xr36fHLM4Dt40ccqjGhu5g&e=2075285625&scheme=https
+
+#EXTINF:-1 tvg-id="livxow-89fa5c85b188" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/132/image/dark" group-title="Basketball: NBA (Pistons vs Magic)",5Sport STARS[FHD]
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-id="livxow-26b227760ec9" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Wake Forest vs Texas)",TSN 1 FHD[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="livxow-e91dd822746c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Georgia Bulldogs vs BYU)",TSN 3 FHD[FHD]
+#EXTINF:-1 tvg-id="livxow-26b227760ec9" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Wake Forest vs Texas)",TSN 3 FHD[FHD]
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-id="livxow-e91dd822746c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Georgia Bulldogs vs BYU)",CFB HD[HD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://gooz.aapmains.net
-https://chatgpt.hereisman.net/playlist/63838/load-playlist.m3u8|Referer=https://gooz.aapmains.net
-
-#EXTINF:-1 tvg-id="livxow-e91dd822746c" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Georgia Bulldogs vs BYU)",SD SERVER[SD]
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=http://www.fawanews.sc/
-http://193.47.62.41/hls/VIIIA.m3u8|Referer=http://www.fawanews.sc/
+#EXTINF:-1 tvg-id="livxow-26b227760ec9" tvg-logo="https://img.sofascore.com/api/v1/unique-tournament/32199/image/dark" group-title="American football: NCAA Division FBS (Wake Forest vs Texas)",ESPN DEPORTES FHD[FHD]
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=65cb9621899ef1b3815e01f9d441aa9f:a4fa4d7cb0525057990cd5a34802b0e7
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd
 
